@@ -1,0 +1,7 @@
+{
+  "SaveDirectory": "C:\\Path\\To\\Your\\Notes",
+  "DateFormat": "yyMMdd",
+  "FileNameSuffix": "_ReadingBook.md",
+  "ModelName": "models/gemini-2.0-flash",
+  "ApiKey": ""
+}
